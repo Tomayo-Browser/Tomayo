@@ -1,0 +1,35 @@
+name: Performance report
+description: Report high resource usage, slow loading or responsiveness issues.
+title: "[Performance]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Aniki version
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: OS, CPU, GPU and RAM
+    validations:
+      required: true
+  - type: textarea
+    id: workload
+    attributes:
+      label: Workload and reproduction steps
+      description: Include tab count, relevant settings and whether the browser was cold or warm.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Observed performance
+      description: Include memory, CPU, startup or load times, measurement method and comparison conditions if available.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional evidence (optional)
+      description: Redact private information before sharing.
