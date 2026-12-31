@@ -1,6 +1,6 @@
 # Community guidelines
 
-Help make Aniki's community welcoming and constructive.
+Help make Tomayo's community welcoming and constructive.
 
 - Treat others respectfully, including when disagreeing.
 - Keep feedback relevant and actionable.

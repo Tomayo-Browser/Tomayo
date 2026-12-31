@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/aniki-banner.png" alt="Aniki — A smarter way to browse." width="100%" />
+<img src="assets/tomayo-banner.png" alt="Tomayo — Browse your way." width="100%" />
 
 An independent browser built with Rust, designed around privacy, resource efficiency and everyday convenience.
 
 **Currently in development · Early access in preparation**
 
-[Releases](https://github.com/Aniki-Browser/Aniki/releases) · [Report a bug](https://github.com/Aniki-Browser/Aniki/issues/new/choose) · [Community](https://github.com/Aniki-Browser/Aniki/discussions) · [Support Aniki](https://ko-fi.com/anikibrowser)
+[Releases](https://github.com/Aniki-Browser/Aniki/releases) · [Report a bug](https://github.com/Aniki-Browser/Aniki/issues/new/choose) · [Community](https://github.com/Aniki-Browser/Aniki/discussions) · [Support Tomayo](https://ko-fi.com/anikibrowser)
 
 </div>
 
@@ -14,7 +14,7 @@ An independent browser built with Rust, designed around privacy, resource effici
 
 ## Browsing, built around you
 
-Aniki aims to make everyday browsing more useful without unnecessary complexity or forced AI integration.
+Tomayo aims to make everyday browsing more useful without unnecessary complexity or forced AI integration.
 
 | Feature | What it is designed to do |
 | --- | --- |
@@ -29,7 +29,7 @@ Aniki aims to make everyday browsing more useful without unnecessary complexity 
 
 ## Development status
 
-Aniki is under active development. Early access builds are being prepared; no public download is available yet. Features and behavior may change during testing.
+Tomayo is under active development. Early access builds are being prepared; no public download is available yet. Features and behavior may change during testing.
 
 This repository is the official public hub for releases, development updates and community feedback, not the browser source-code repository.
 
@@ -53,9 +53,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) and [community guidel
 - Customization without clutter.
 - Community-driven development.
 
-## Support Aniki
+## Support Tomayo
 
-Aniki is independently developed. Optional contributions help support development and future improvements.
+Tomayo is independently developed. Optional contributions help support development and future improvements.
 
-[Support Aniki on Ko-fi](https://ko-fi.com/anikibrowser)
+[Support Tomayo on Ko-fi](https://ko-fi.com/anikibrowser)
 

@@ -1,4 +1,4 @@
-# Contributing to Aniki
+# Contributing to Tomayo
 
 This repository is the public hub for releases, feedback and development updates. It does not currently distribute the browser source code.
 
