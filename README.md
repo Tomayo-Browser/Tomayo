@@ -6,7 +6,7 @@ An independent browser built with Rust, designed around privacy, resource effici
 
 **Currently in development · Early access in preparation**
 
-[Releases](https://github.com/Aniki-Browser/Aniki/releases) · [Report a bug](https://github.com/Aniki-Browser/Aniki/issues/new/choose) · [Community](https://github.com/Aniki-Browser/Aniki/discussions) · [Support Tomayo](https://ko-fi.com/anikibrowser)
+[Releases](https://github.com/Aniki-Browser/Aniki/releases) · [Report a bug](https://github.com/Aniki-Browser/Aniki/issues/new/choose) · [Community](https://github.com/Aniki-Browser/Aniki/discussions) · [Support Tomayo](https://ko-fi.com/tomayobrowser)
 
 </div>
 
@@ -57,5 +57,5 @@ Please read the [contribution guidelines](CONTRIBUTING.md) and [community guidel
 
 Tomayo is independently developed. Optional contributions help support development and future improvements.
 
-[Support Tomayo on Ko-fi](https://ko-fi.com/anikibrowser)
+[Support Tomayo on Ko-fi](https://ko-fi.com/tomayobrowser)
 
