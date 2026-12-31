@@ -1,8 +1,6 @@
 <div align="center">
 
-# ANIKI
-
-### A smarter way to browse.
+<img src="assets/aniki-banner.png" alt="Aniki — A smarter way to browse." width="100%" />
 
 An independent browser built with Rust, designed around privacy, resource efficiency and everyday convenience.
 
@@ -61,10 +59,3 @@ Aniki is independently developed. Optional contributions help support developmen
 
 [Support Aniki on Ko-fi](https://ko-fi.com/anikibrowser)
 
----
-
-<div align="center">
-
-**Aniki — A smarter way to browse.**
-
-</div>
