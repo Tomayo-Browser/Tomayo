@@ -18,4 +18,4 @@ This roadmap describes priorities, not promised features or release dates.
 - Refine optional AI tools without making them a requirement.
 - Evaluate community suggestions against privacy, performance and usability goals.
 
-Follow [Discussions](https://github.com/Aniki-Browser/Aniki/discussions) for updates.
+Follow [Discussions](https://github.com/Tomayo-Browser/Tomayo/discussions) for updates.
