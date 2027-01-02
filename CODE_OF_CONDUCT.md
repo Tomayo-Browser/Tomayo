@@ -8,4 +8,4 @@ Help make Tomayo's community welcoming and constructive.
 - Do not post malicious downloads or exploit details.
 - Respect the privacy of testers and other community members.
 
-Maintainers may moderate content or restrict participation when necessary. Contact anikibrowser@gmail.com privately about moderation concerns.
+Maintainers may moderate content or restrict participation when necessary. Contact Tomayobrowser@gmail.com privately about moderation concerns.
