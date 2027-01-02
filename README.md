@@ -6,7 +6,7 @@ An independent browser built with Rust, designed around privacy, resource effici
 
 **Currently in development · Early access in preparation**
 
-[Releases](https://github.com/Aniki-Browser/Aniki/releases) · [Report a bug](https://github.com/Aniki-Browser/Aniki/issues/new/choose) · [Community](https://github.com/Aniki-Browser/Aniki/discussions) · [Support Tomayo](https://ko-fi.com/tomayobrowser)
+[Releases](https://github.com/Tomayo-Browser/Tomayo/releases) · [Report a bug](https://github.com/Tomayo-Browser/Tomayo/issues/new/choose) · [Community](https://github.com/Tomayo-Browser/Tomayo/discussions) · [Support Tomayo](https://ko-fi.com/tomayobrowser)
 
 </div>
 
@@ -37,9 +37,9 @@ This repository is the official public hub for releases, development updates and
 
 | I want to… | Where to go |
 | --- | --- |
-| Report a bug or performance issue | [Issue forms](https://github.com/Aniki-Browser/Aniki/issues/new/choose) |
-| Suggest a feature | [Feature requests](https://github.com/Aniki-Browser/Aniki/issues/new/choose) |
-| Ask a question or share ideas | [Discussions](https://github.com/Aniki-Browser/Aniki/discussions) |
+| Report a bug or performance issue | [Issue forms](https://github.com/Tomayo-Browser/Tomayo/issues/new/choose) |
+| Suggest a feature | [Feature requests](https://github.com/Tomayo-Browser/Tomayo/issues/new/choose) |
+| Ask a question or share ideas | [Discussions](https://github.com/Tomayo-Browser/Tomayo/discussions) |
 | Follow development priorities | [Roadmap](ROADMAP.md) |
 | Report a security vulnerability | [Security policy](SECURITY.md) |
 
